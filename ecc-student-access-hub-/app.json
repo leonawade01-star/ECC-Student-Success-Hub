@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "ECC Student Success Hub",
+    "slug": "ecc-student-success-hub",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#004A99"
+    },
+    "android": {
+      "package": "jm.edu.ecc.studentsuccesshub",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#004A99"
+      }
+    }
+  }
+}
